@@ -1,0 +1,8 @@
+# игровые данные и сборки — не публикуются
+gamedata/
+build/
+*.aarch64
+*.log
+__pycache__/
+*.pyc
+.env
