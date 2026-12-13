@@ -7,6 +7,11 @@
 исправить**: все грабли, с которыми мы столкнулись, описаны в [docs/PITFALLS.md](docs/PITFALLS.md),
 пошаговая сборка с командами для копирования — в [INSTALL.md](INSTALL.md).
 
+> **Код порта с нашими правками:** [Haidegger22/nfsu1-recompiled-zero3w](https://github.com/Haidegger22/nfsu1-recompiled-zero3w)
+> — форк [mpjsilva/nfsu1-recompiled-r36s](https://github.com/mpjsilva/nfsu1-recompiled-r36s) со всеми
+> исправлениями из [docs/PITFALLS.md](docs/PITFALLS.md). Этот репозиторий — документация и сборка,
+> исходники с правками — там.
+
 Игровые файлы в репозиторий не входят: нужна своя копия игры.
 
 ## Железо и система, на которых проверено
@@ -33,10 +38,6 @@ Zero 3W сведено к двум вещам: `LD_LIBRARY_PATH` (см. граб
 | **nfsu2-recompiled** | [codepdbh](https://github.com/codepdbh/nfsu2-recompiled) | Рантайм, на котором работает игра: гостевая память, планировщик, обработка исключений, D3D9-слой. Порт R36S использует его же. |
 | **pcrecomp** | [sp00nznet](https://github.com/sp00nznet/pcrecomp) | Статический рекомпилятор x86 → C. Подняты все 22 тысячи функций игры. |
 | **UG1VITA** | [NDRWhun](https://github.com/NDRWhun/UG1VITA) | Изучался как альтернатива (рекомпиляция под PS Vita). От идеи отказались: Vita3K на ARM неиграбелен, но проект помог понять устройство игры. |
-
-**Готовый форк с нашими правками:** [Haidegger22/nfsu1-recompiled-zero3w](https://github.com/Haidegger22/nfsu1-recompiled-zero3w) —
-тот же код апстрима плюс всё, что описано ниже и в [docs/PITFALLS.md](docs/PITFALLS.md), одним коммитом.
-Именно его и надо клонировать, если не хочется вносить правки руками.
 
 Отдельное спасибо авторам за то, что код открыт: слой D3D9, рантайм и рекомпилятор — это 99% работы,
 мы добавили только то, что нужно для запуска на этой плате.
@@ -89,3 +90,10 @@ cd nfsu1-recompiled-r36s && git checkout 35548b8 -- .   # пин — в INSTALL.
 
 Код порта — под лицензией исходного проекта (см. `LICENSE` форка). Игровые данные, музыка и
 логотипы принадлежат EA; в репозитории их нет и быть не может — используйте свою легальную копию.
+
+## Ссылки
+
+* Код порта с правками — https://github.com/Haidegger22/nfsu1-recompiled-zero3w
+* Апстрим порта — https://github.com/mpjsilva/nfsu1-recompiled-r36s
+* Рантайм — https://github.com/codepdbh/nfsu2-recompiled
+* Рекомпилятор — https://github.com/sp00nznet/pcrecomp
