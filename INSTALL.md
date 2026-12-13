@@ -54,8 +54,10 @@ ls ~/games/nfsu1-iso        # Global Cars Tracks FrontEnd Sound ... Speed.exe
 ```bash
 mkdir -p ~/repos && cd ~/repos
 
-# порт (наш форк — тот же код, плюс исправления из docs/PITFALLS.md)
-git clone https://github.com/mpjsilva/nfsu1-recompiled-r36s.git
+# порт: наш форк (апстрим + все исправления из docs/PITFALLS.md)
+git clone https://github.com/Haidegger22/nfsu1-recompiled-zero3w.git nfsu1-recompiled-r36s
+# если нужен чистый апстрим без правок — вместо строки выше:
+# git clone https://github.com/mpjsilva/nfsu1-recompiled-r36s.git
 cd nfsu1-recompiled-r36s
 
 # рекомпилятор и его патчи (18 штук, лежат в репозитории порта)
