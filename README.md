@@ -59,10 +59,12 @@ Zero 3W сведено к двум вещам: `LD_LIBRARY_PATH` (см. граб
 1. `scripts/patch_u1_table_loops.py` — границы таблицы в поднятом коде (иначе SIGSEGV за концом образа).
 2. `ports/r36s/main.cpp` — слой ремапа клавиш (`NFSU1_KEYMAP`, `~/.config/nfsu1/keymap.ini`),
    поддержка цифрового блока (`SDLK_KP_*`), подавление Shift в режиме вождения.
-3. `ports/r36s/d3d9_gles/d3d9_gles.cpp` — фикс чёрного мира при нитро (blend `ZERO/BLENDFACTOR`),
-   защита от нулевого vtable в `applyTextures`, диагностика кадра (`/tmp/nfsu_trace`, `[PROBE]`).
+3. `ports/r36s/d3d9_gles/` — защита от освобождённых текстур при смене настроек графики
+   (`cacheBoundTexture` + реестр живых объектов `d3d9ObjectAlive`), фикс чёрного мира при нитро
+   (blend `ZERO/BLENDFACTOR`), диагностика кадра (`/tmp/nfsu_trace`, `[PROBE]`).
 4. `android/app/src/main/cpp/guest_kernel.inc` — сохранение гостевого реестра в
-   `~/.config/nfsu1/registry.ini` (`NFSU1_REGISTRY`).
+   `~/.config/nfsu1/registry.ini` (`NFSU1_REGISTRY`), `guest_files.inc` — регистронезависимый
+   поиск файлов, как в Windows.
 
 ## Структура репозитория
 
